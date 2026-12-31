@@ -3,360 +3,380 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jayesh Patil | Data Science & Python Developer</title>
-    <meta name="description" content="Portfolio of Jayesh Patil, BCA graduate and aspiring Data Scientist skilled in Python, SQL and Power BI.">
-    <meta name="theme-color" content="#0b0a09">
-    <meta property="og:title" content="Jayesh Patil | Data Science & Python Developer">
-    <meta property="og:description" content="BCA graduate. Python, SQL, Power BI, Pandas, web development.">
-    <meta property="og:type" content="website">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ff8a4c'/><stop offset='1' stop-color='%23ff5d8f'/></linearGradient></defs><rect width='100' height='100' rx='26' fill='url(%23g)'/><text x='50' y='67' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='%231a0e06'>JP</text></svg>">
+    <title>Jayesh Patil — Data Science & Python Developer</title>
+    <meta name="description" content="Portfolio of Jayesh Patil — BCA graduate building analytics pipelines, SQL/Power BI systems, and modern web applications.">
+    <meta name="theme-color" content="#06070a">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234f46e5'/><text x='50' y='67' font-size='48' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>JP</text></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
     <script>
-        try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+        try {
+            var t = localStorage.getItem("theme");
+            if (t) document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
     </script>
     <link rel="stylesheet" href="style.css">
-    <noscript>
-        <style>
-            #intro{display:none}
-            .hero-reveal,.reveal{opacity:1!important;transform:none!important}
-            body.intro-active .hero-photo img{visibility:visible!important}
-            body.intro-active{overflow:auto!important}
-        </style>
-    </noscript>
 </head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="aurora aurora-a" aria-hidden="true"></div>
+    <div class="aurora aurora-b" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
 
-<body class="intro-active">
+    <a href="#main" class="skip">Skip to content</a>
 
-<!-- ============ APPLE-STYLE INTRO ============ -->
-<div id="intro" aria-hidden="true">
-    <div class="intro-hello" id="introHello"></div>
-    <img id="introPhoto" src="Profile.jpeg" alt="">
-    <button id="skipIntro" type="button">Skip</button>
-</div>
+    <header class="nav-wrap" id="header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a href="#home" class="logo">
+                <span class="logo-badge">JP</span>
+                <span>jayesh.patil</span>
+            </a>
 
-<a href="#main" class="skip">Skip to content</a>
-<div class="scroll-progress" id="scrollProgress"></div>
-<div class="bg-aurora"><i></i><i></i><i></i></div>
-<div class="bg-grid"></div>
-<div class="bg-grain"></div>
-
-<!-- ============ NAV ============ -->
-<header id="header">
-    <nav class="container">
-        <a href="#home" class="logo"><span class="logo-mark">JP</span> Jayesh Patil</a>
-        <ul id="navLinks">
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#journey">Journey</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="nav-right">
-            <button class="kbd-btn" id="openPalette" aria-label="Open quick jump menu">
-                <i class="fas fa-magnifying-glass"></i><span>Quick jump</span><kbd>Ctrl K</kbd>
-            </button>
-            <button class="theme-btn" id="themeBtn" aria-label="Toggle dark and light theme"><i class="fas fa-moon"></i></button>
-            <a href="assets/resume.pdf" class="nav-cta" download>Resume</a>
-            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
-        </div>
-    </nav>
-</header>
-
-<main id="main">
-
-<!-- ============ HERO ============ -->
-<section class="hero container" id="home">
-    <div class="hero-text">
-        <p class="status hero-reveal"><span class="dot"></span> Available for entry-level roles</p>
-        <h1 class="hero-reveal">Hi, I'm<br><span class="grad serif">Jayesh Patil</span></h1>
-        <h2 class="role hero-reveal"><span class="typing"></span><span class="caret"></span></h2>
-        <p class="summary hero-reveal">
-            I turn data into insight and ideas into working software. BCA graduate with hands-on
-            experience in Python, SQL, Power BI and web development.
-        </p>
-        <div class="buttons hero-reveal">
-            <a href="#projects" class="btn btn-primary">View my work <i class="fas fa-arrow-right"></i></a>
-            <a href="#contact" class="btn btn-secondary">Contact me</a>
-        </div>
-        <div class="links hero-reveal">
-            <!-- TODO: replace # with your real GitHub and LinkedIn URLs -->
-            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="mailto:jp0607523@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        </div>
-    </div>
-
-    <div class="hero-photo">
-        <div class="photo-card">
-            <div class="photo-glow"></div>
-            <img id="heroImg" src="C:\Users\JAYESH PATIL\Downloads\Profile.jpeg" alt="Portrait of Jayesh Patil" width="300" height="375" decoding="async">
-        </div>
-    </div>
-</section>
-
-<!-- ============ STATS ============ -->
-<section class="stats-wrap container">
-    <div class="stats reveal">
-        <!-- TODO: update these numbers to match your real profile -->
-        <div class="stat"><h3 data-count="3">0</h3><p>Internships</p></div>
-        <div class="stat"><h3 data-count="13">0</h3><p>Technologies</p></div>
-        <div class="stat"><h3 data-count="1">0</h3><p>Live project</p></div>
-        <div class="stat"><h3 data-count="1" data-suffix=" BCA">0</h3><p>Degree</p></div>
-    </div>
-</section>
-
-<!-- ============ MARQUEE ============ -->
-<div class="marquee" aria-label="Technologies">
-    <div class="marquee-track">
-        <span><i class="fab fa-python"></i> Python</span><span><i class="fas fa-database"></i> SQL</span>
-        <span><i class="fas fa-chart-column"></i> Power BI</span><span><i class="fas fa-table"></i> Excel</span>
-        <span><i class="fas fa-table-cells"></i> Pandas</span><span><i class="fas fa-cube"></i> NumPy</span>
-        <span><i class="fas fa-brain"></i> Scikit-learn</span><span><i class="fab fa-java"></i> Java</span>
-        <span><i class="fab fa-html5"></i> HTML</span><span><i class="fab fa-css3-alt"></i> CSS</span>
-        <span><i class="fab fa-js"></i> JavaScript</span>
-        <span aria-hidden="true"><i class="fab fa-python"></i> Python</span><span aria-hidden="true"><i class="fas fa-database"></i> SQL</span>
-        <span aria-hidden="true"><i class="fas fa-chart-column"></i> Power BI</span><span aria-hidden="true"><i class="fas fa-table"></i> Excel</span>
-        <span aria-hidden="true"><i class="fas fa-table-cells"></i> Pandas</span><span aria-hidden="true"><i class="fas fa-cube"></i> NumPy</span>
-        <span aria-hidden="true"><i class="fas fa-brain"></i> Scikit-learn</span><span aria-hidden="true"><i class="fab fa-java"></i> Java</span>
-        <span aria-hidden="true"><i class="fab fa-html5"></i> HTML</span><span aria-hidden="true"><i class="fab fa-css3-alt"></i> CSS</span>
-        <span aria-hidden="true"><i class="fab fa-js"></i> JavaScript</span>
-    </div>
-</div>
-
-<!-- ============ ABOUT ============ -->
-<section id="about" class="container">
-    <div class="section-head reveal">
-        <span class="eyebrow">01 / About</span>
-        <h2>Curious, consistent and <span class="grad serif">hands-on</span></h2>
-    </div>
-    <div class="bento">
-        <div class="card b-wide reveal">
-            <h3><i class="fas fa-user"></i> Who I am</h3>
-            <p>
-                I am a dedicated BCA graduate with a strong foundation in computer applications.
-                I work with Python, SQL, Java and web technologies, and I am building my career in
-                Data Science. I enjoy learning new tools and turning real-world problems into
-                well-structured, working solutions.
-            </p>
-        </div>
-        <div class="card reveal">
-            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-            <p>Bachelor of Computer Applications (BCA)</p>
-        </div>
-        <div class="card reveal">
-            <h3><i class="fas fa-bullseye"></i> Focus</h3>
-            <p>Data Science, analytics and Python development.</p>
-        </div>
-        <div class="card reveal">
-            <h3><i class="fas fa-seedling"></i> Learning</h3>
-            <p>Machine learning, data visualisation and clean code practices.</p>
-        </div>
-        <div class="card b-wide reveal">
-            <h3><i class="fas fa-handshake"></i> What I bring</h3>
-            <ul class="highlights">
-                <li>Strong fundamentals in programming and databases</li>
-                <li>Practical experience from three internships</li>
-                <li>Fast learner who enjoys solving real problems</li>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#stack">Stack</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-        </div>
-    </div>
-</section>
 
-<!-- ============ SERVICES ============ -->
-<section id="services" class="container">
-    <div class="section-head reveal">
-        <span class="eyebrow">02 / What I do</span>
-        <h2>How I can <span class="grad serif">help</span></h2>
-    </div>
-    <div class="grid-3">
-        <div class="card service reveal">
-            <div class="icon-box"><i class="fas fa-chart-pie"></i></div>
-            <h3>Data Analysis</h3>
-            <p>Clean, explore and visualise data using Python, SQL, Excel and Power BI to find useful answers.</p>
-        </div>
-        <div class="card service reveal">
-            <div class="icon-box"><i class="fab fa-python"></i></div>
-            <h3>Python Development</h3>
-            <p>Scripts and applications that automate tasks and process data reliably, written in clean Python.</p>
-        </div>
-        <div class="card service reveal">
-            <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
-            <h3>Web Development</h3>
-            <p>Responsive, fast websites and web apps built with HTML, CSS and JavaScript.</p>
-        </div>
-    </div>
-</section>
+            <div class="nav-actions">
+                <button class="cmd-btn" id="openPalette" type="button" aria-label="Open command palette">
+                    <i class="fas fa-magnifying-glass"></i>
+                    <span class="cmd-label">Jump</span>
+                    <kbd>Ctrl K</kbd>
+                </button>
+                <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle color theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
 
-<!-- ============ SKILLS ============ -->
-<section id="skills" class="container">
-    <div class="section-head reveal">
-        <span class="eyebrow">03 / Skills</span>
-        <h2>Tools I <span class="grad serif">work with</span></h2>
-    </div>
-    <div class="grid-3">
-        <div class="card reveal">
-            <h3><i class="fas fa-chart-line"></i> Data &amp; Analytics</h3>
-            <ul class="tags"><li>Python</li><li>SQL</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Power BI</li><li>Excel</li></ul>
-        </div>
-        <div class="card reveal">
-            <h3><i class="fas fa-terminal"></i> Programming</h3>
-            <ul class="tags"><li>Python</li><li>Java</li><li>C</li><li>C++</li></ul>
-        </div>
-        <div class="card reveal">
-            <h3><i class="fas fa-code"></i> Web Development</h3>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-        </div>
-    </div>
-</section>
+    <main class="container" id="main">
+        <section class="hero" id="home">
+            <div class="hero-grid">
+                <div class="hero-copy reveal">
+                    <div class="availability">
+                        <span class="pulse-dot"></span>
+                        <span>Open to Data Analyst, Data Science &amp; Python Roles</span>
+                    </div>
 
-<!-- ============ PROJECTS ============ -->
-<section id="projects" class="container">
-    <div class="section-head reveal">
-        <span class="eyebrow">04 / Projects</span>
-        <h2>Selected <span class="grad serif">work</span></h2>
-    </div>
-    <div class="projects-grid">
-        <article class="card project reveal">
-            <div class="cover cover-a"><i class="fas fa-stopwatch"></i></div>
-            <div class="project-body">
-                <div class="project-title">
-                    <h3>Online Quiz Platform</h3>
-                    <div class="project-links">
-                        <!-- TODO: add your real links -->
-                        <a href="#" aria-label="Source code"><i class="fab fa-github"></i></a>
-                        <a href="#" aria-label="Live demo"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    <h1>
+                        Engineering data systems <br>
+                        <span class="grad-text">with measurable clarity.</span>
+                    </h1>
+
+                    <p class="hero-lead">
+                        I’m <strong>Jayesh Patil</strong>, a BCA graduate specializing in
+                        <span class="token">Python</span>, <span class="token">SQL</span>, and
+                        <span class="token">Power BI</span> — turning raw datasets into structured
+                        pipelines, dashboards, and reliable web software.
+                    </p>
+
+                    <div class="cta-group">
+                        <button type="button" class="btn btn-primary magnetic" id="openResumeModal">
+                            <i class="fas fa-file-lines"></i> Preview Resume
+                        </button>
+                        <a href="assets/resume.pdf" class="btn btn-secondary magnetic" download>
+                            <i class="fas fa-file-arrow-down"></i> Download PDF
+                        </a>
+                        <button type="button" class="btn btn-ghost magnetic" data-email="jp0607523@gmail.com">
+                            <i class="far fa-copy"></i> Copy Email
+                        </button>
+                    </div>
+
+                    <div class="hero-meta">
+                        <!-- TODO: Replace # with real GitHub & LinkedIn URLs -->
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="magnetic">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="magnetic">
+                            <i class="fab fa-linkedin-in"></i> LinkedIn
+                        </a>
+                        <a href="mailto:jp0607523@gmail.com" class="magnetic">
+                            <i class="far fa-envelope"></i> jp0607523@gmail.com
+                        </a>
                     </div>
                 </div>
-                <p>Timer-based quiz application with automatic score calculation and instant results.</p>
-                <!-- TODO: edit highlights to match what you actually built -->
-                <ul class="highlights">
-                    <li>Countdown timer per quiz with auto-submit</li>
-                    <li>Instant score calculation and result summary</li>
-                    <li>Responsive layout in vanilla JavaScript</li>
-                </ul>
-                <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            </div>
-        </article>
 
-        <!-- TODO: duplicate the <article> above for each new project; use cover-a, cover-b or cover-c for different colours -->
-        <article class="card project project-empty reveal">
-            <div class="cover cover-b"><i class="fas fa-chart-column"></i></div>
-            <div class="project-body">
-                <h3>Data Analysis Project</h3>
-                <p>A Pandas / Power BI analysis project is in progress. Add it here when ready.</p>
-                <ul class="tags small"><li>Python</li><li>Pandas</li><li>Power BI</li></ul>
+                <aside class="hero-card surface spotlight reveal" aria-label="Candidate profile card">
+                    <div class="portrait-wrap" id="portraitWrap">
+                        <img id="profilePhoto" src="image/Jayu.jpeg" alt="Portrait of Jayesh Patil">
+                        <div class="avatar-fallback" aria-hidden="true">JP</div>
+                        <span class="online-badge" title="Available for opportunities"></span>
+                    </div>
+                    <div class="card-identity">
+                        <h2>Jayesh Patil</h2>
+                        <p>BCA &middot; Data &amp; Python Developer</p>
+                    </div>
+                    <dl class="mini-specs">
+                        <div><dt>Focus</dt><dd>Analytics &amp; ML</dd></div>
+                        <div><dt>Internships</dt><dd>3 Completed</dd></div>
+                        <div><dt>Status</dt><dd class="spec-ok">Immediate</dd></div>
+                    </dl>
+                </aside>
             </div>
-        </article>
-    </div>
-</section>
+        </section>
 
-<!-- ============ JOURNEY ============ -->
-<section id="journey" class="container">
-    <div class="section-head reveal">
-        <span class="eyebrow">05 / Journey</span>
-        <h2>Education &amp; <span class="grad serif">experience</span></h2>
-    </div>
-    <ol class="timeline">
-        <!-- TODO: add dates and one line about what you actually did in each internship -->
-        <li class="reveal">
-            <span class="tl-dot"></span>
-            <div class="card">
-                <span class="tl-tag">Internship</span>
-                <h3>AICTE</h3>
-                <p>Virtual internship focused on practical, industry-oriented skills.</p>
+        <section class="section" id="about">
+            <div class="section-head reveal">
+                <span class="eyebrow">01 / PROFILE</span>
+                <h2>First-principles execution across data and code.</h2>
             </div>
-        </li>
-        <li class="reveal">
-            <span class="tl-dot"></span>
-            <div class="card">
-                <span class="tl-tag">Internship</span>
-                <h3>Oasis Infobyte</h3>
-                <p>Completed hands-on tasks and projects as part of the internship programme.</p>
-            </div>
-        </li>
-        <li class="reveal">
-            <span class="tl-dot"></span>
-            <div class="card">
-                <span class="tl-tag">Internship</span>
-                <h3>CodSoft</h3>
-                <p>Built practical projects and strengthened programming fundamentals.</p>
-            </div>
-        </li>
-        <li class="reveal">
-            <span class="tl-dot"></span>
-            <div class="card">
-                <span class="tl-tag edu">Education</span>
-                <h3>Bachelor of Computer Applications</h3>
-                <p>Foundation in programming, databases, data structures and software development.</p>
-            </div>
-        </li>
-    </ol>
-</section>
 
-<!-- ============ CONTACT ============ -->
-<section id="contact" class="container">
-    <div class="contact card reveal">
-        <span class="eyebrow">06 / Contact</span>
-        <h2>Let's build something <span class="grad serif">together</span></h2>
-        <p>I am open to entry-level opportunities in data and software. Send a message and I will reply soon.</p>
-        <form class="contact-form" id="contactForm" novalidate>
-            <div class="row">
-                <label>Name<input type="text" id="cfName" required autocomplete="name"></label>
-                <label>Email<input type="email" id="cfEmail" required autocomplete="email"></label>
+            <div class="bento">
+                <article class="surface spotlight bento-wide reveal">
+                    <span class="micro-label">APPROACH</span>
+                    <h3>From messy tables to decision-grade outputs.</h3>
+                    <p>
+                        I focus on reproducible workflows: validating schemas, writing clean SQL joins,
+                        transforming datasets in Pandas, and presenting findings through clear BI views
+                        or responsive interfaces.
+                    </p>
+                </article>
+
+                <article class="surface spotlight bento-metric reveal">
+                    <span class="metric-num grad-text">BCA</span>
+                    <span class="metric-caption">Computer Applications Degree</span>
+                </article>
+
+                <article class="surface spotlight bento-metric reveal">
+                    <span class="metric-num grad-text">03</span>
+                    <span class="metric-caption">Industry Internships</span>
+                </article>
+
+                <article class="surface spotlight bento-full reveal">
+                    <span class="micro-label">CURRENT PRIORITIES</span>
+                    <div class="priority-row">
+                        <div class="priority-item">
+                            <i class="fas fa-database"></i>
+                            <span>Relational SQL &amp; ETL Hygiene</span>
+                        </div>
+                        <div class="priority-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Executive Power BI Storytelling</span>
+                        </div>
+                        <div class="priority-item">
+                            <i class="fas fa-robot"></i>
+                            <span>Applied ML with Scikit-learn</span>
+                        </div>
+                    </div>
+                </article>
             </div>
-            <label>Message<textarea id="cfMessage" rows="5" required></textarea></label>
-            <p class="form-error" id="formError" role="alert"></p>
-            <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send message</button>
-            <p class="form-note">Opens your email app with the message ready to send.</p>
-        </form>
-    </div>
-</section>
+        </section>
 
-</main>
+        <section class="section" id="stack">
+            <div class="section-head reveal">
+                <span class="eyebrow">02 / CAPABILITIES</span>
+                <h2>Core technical stack.</h2>
+            </div>
 
-<footer>
-    <div class="container footer-inner">
-        <p>&copy; <span id="year"></span> Jayesh Patil. All rights reserved.</p>
-        <div class="links">
-            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="mailto:jp0607523@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <div class="stack-grid">
+                <article class="surface spotlight stack-card reveal">
+                    <div class="stack-icon"><i class="fas fa-chart-column"></i></div>
+                    <h3>Data &amp; Analytics</h3>
+                    <p>Data wrangling, KPI modeling, statistical summaries, and interactive dashboards.</p>
+                    <ul class="chips">
+                        <li>Python</li><li>SQL</li><li>Pandas</li><li>NumPy</li>
+                        <li>Scikit-learn</li><li>Power BI</li><li>Excel</li>
+                    </ul>
+                </article>
+
+                <article class="surface spotlight stack-card reveal">
+                    <div class="stack-icon"><i class="fas fa-terminal"></i></div>
+                    <h3>Programming</h3>
+                    <p>Structured logic, OOP architecture, algorithmic thinking, and scripting.</p>
+                    <ul class="chips">
+                        <li>Python</li><li>Java</li><li>C</li><li>C++</li>
+                    </ul>
+                </article>
+
+                <article class="surface spotlight stack-card reveal">
+                    <div class="stack-icon"><i class="fas fa-code"></i></div>
+                    <h3>Web Engineering</h3>
+                    <p>Semantic markup, modern CSS layout systems, and accessible client-side logic.</p>
+                    <ul class="chips">
+                        <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-head-row reveal">
+                <div>
+                    <span class="eyebrow">03 / SELECTED WORK</span>
+                    <h2>Projects &amp; case studies.</h2>
+                </div>
+                <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+                    <button type="button" class="tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+                    <button type="button" class="tab" data-filter="data" role="tab" aria-selected="false">Data &amp; BI</button>
+                    <button type="button" class="tab" data-filter="web" role="tab" aria-selected="false">Web</button>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <article class="surface spotlight project-card reveal" data-category="web">
+                    <div class="project-top">
+                        <span class="pill-tag">Web Engineering</span>
+                        <div class="project-actions">
+                            <a href="#" aria-label="Quiz Platform GitHub repository" class="magnetic"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Quiz Platform live demo" class="magnetic"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3>Online Quiz Platform</h3>
+                    <p>Timed assessment application with deterministic scoring, auto-submission on expiry, and instant result breakdowns.</p>
+                    <ul class="bullets">
+                        <li>Countdown state machine with zero-latency auto-submit</li>
+                        <li>Client-side score auditing and summary view</li>
+                        <li>Responsive UI built with semantic HTML, CSS &amp; JS</li>
+                    </ul>
+                    <ul class="chips mono">
+                        <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+                    </ul>
+                </article>
+
+                <article class="surface spotlight project-card project-draft reveal" data-category="data">
+                    <div class="project-top">
+                        <span class="pill-tag muted">Case Study in Progress</span>
+                    </div>
+                    <h3>Sales &amp; Retention Analytics Suite</h3>
+                    <p>Planned SQL warehouse queries, Python cohort cleaning, and Power BI executive reporting.</p>
+                    <ul class="bullets">
+                        <li>TODO: Add dataset scope (rows, time span, source)</li>
+                        <li>TODO: Add quantified business finding or KPI delta</li>
+                    </ul>
+                    <ul class="chips mono">
+                        <li>SQL</li><li>Python</li><li>Power BI</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="section-head reveal">
+                <span class="eyebrow">04 / EXPERIENCE</span>
+                <h2>Internships &amp; credentials.</h2>
+            </div>
+
+            <ol class="exp-timeline">
+                <li class="surface spotlight exp-row reveal">
+                    <div class="exp-marker"></div>
+                    <div class="exp-content">
+                        <div class="exp-header">
+                            <h3>CodSoft</h3>
+                            <span class="mono-tag">Internship</span>
+                        </div>
+                        <p>TODO: Add exact role, duration, and 1 measurable deliverable built during the program.</p>
+                    </div>
+                </li>
+                <li class="surface spotlight exp-row reveal">
+                    <div class="exp-marker"></div>
+                    <div class="exp-content">
+                        <div class="exp-header">
+                            <h3>Oasis Infobyte</h3>
+                            <span class="mono-tag">Internship</span>
+                        </div>
+                        <p>TODO: Add exact role, duration, and key Python / analytics / web task completed.</p>
+                    </div>
+                </li>
+                <li class="surface spotlight exp-row reveal">
+                    <div class="exp-marker"></div>
+                    <div class="exp-content">
+                        <div class="exp-header">
+                            <h3>AICTE</h3>
+                            <span class="mono-tag">Virtual Internship</span>
+                        </div>
+                        <p>TODO: Add program track, completion year, and verified certificate details.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="surface spotlight contact-panel reveal">
+                <div class="contact-info">
+                    <span class="eyebrow">05 / CONTACT</span>
+                    <h2>Let’s build something <span class="grad-text">reliable.</span></h2>
+                    <p>
+                        Available for entry-level Data Science, Analytics, and Python roles.
+                        Send a brief note or copy my email directly.
+                    </p>
+                    <button type="button" class="btn btn-secondary magnetic" data-email="jp0607523@gmail.com">
+                        <i class="far fa-copy"></i> jp0607523@gmail.com
+                    </button>
+                </div>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <label>
+                            Name
+                            <input type="text" id="cfName" placeholder="Recruiter or hiring manager" required autocomplete="name">
+                        </label>
+                        <label>
+                            Email
+                            <input type="email" id="cfEmail" placeholder="name@company.com" required autocomplete="email">
+                        </label>
+                    </div>
+                    <label>
+                        Message
+                        <textarea id="cfMessage" rows="4" placeholder="Role details, team, or interview timeline..." required></textarea>
+                    </label>
+                    <p class="form-error" id="formError" role="alert"></p>
+                    <button type="submit" class="btn btn-primary btn-block magnetic">
+                        Send via Email Client <i class="fas fa-arrow-up-right-from-square"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <p>&copy; <span id="year"></span> Jayesh Patil</p>
+        <a href="#home" class="magnetic">Back to top &uarr;</a>
+    </footer>
+
+    <!-- Resume Modal -->
+    <div class="modal" id="resumeModal" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-label="Resume preview">
+            <div class="modal-head">
+                <span>Resume — Jayesh Patil (PDF)</span>
+                <div class="modal-actions">
+                    <a href="assets/resume.pdf" class="btn btn-secondary btn-sm" download>Download</a>
+                    <button type="button" class="icon-btn" id="closeResumeModal" aria-label="Close resume preview">&times;</button>
+                </div>
+            </div>
+            <iframe class="resume-frame" id="resumeFrame" title="Resume PDF preview"></iframe>
         </div>
     </div>
-</footer>
 
-<!-- Command palette -->
-<div class="palette" id="palette" aria-hidden="true">
-    <div class="palette-box" role="dialog" aria-label="Quick jump">
-        <input type="text" id="paletteInput" placeholder="Jump to..." autocomplete="off">
-        <ul id="paletteList"></ul>
-        <p class="palette-hint">&uarr; &darr; navigate &middot; Enter open &middot; Esc close</p>
-    </div>
-</div>
-
-<!-- Assistant -->
-<div class="ai-bot">
-    <div class="chat-window" id="chatWindow">
-        <div class="chat-header"><span>Ask about Jayesh</span><button id="closeChat" aria-label="Close chat">&times;</button></div>
-        <div class="chat-body" id="chatBody">
-            <div class="bot-msg">Hi! Ask me about skills, projects, internships or contact details.</div>
-        </div>
-        <div class="chat-input">
-            <input type="text" id="userMessage" placeholder="Type a question..." autocomplete="off">
-            <button id="sendBtn" aria-label="Send"><i class="fas fa-paper-plane"></i></button>
+    <!-- Command Palette -->
+    <div class="palette" id="palette" aria-hidden="true">
+        <div class="palette-box" role="dialog" aria-modal="true" aria-label="Quick navigation">
+            <div class="palette-head">
+                <i class="fas fa-magnifying-glass"></i>
+                <input type="text" id="paletteInput" placeholder="Search sections or actions..." autocomplete="off">
+            </div>
+            <ul id="paletteList"></ul>
+            <div class="palette-foot">
+                <span><kbd>&uarr;&darr;</kbd> Move</span>
+                <span><kbd>Enter</kbd> Run</span>
+                <span><kbd>Esc</kbd> Close</span>
+            </div>
         </div>
     </div>
-    <button class="chat-btn" id="chatToggle" aria-label="Open chat"><i class="fas fa-comment-dots"></i></button>
-</div>
 
-<div class="cursor"></div>
-<div class="cursor-dot"></div>
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
